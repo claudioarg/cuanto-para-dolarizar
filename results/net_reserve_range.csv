@@ -1,0 +1,4 @@
+definition,deducted_m,net_reserves_m,narrow_gap_m,narrow_conversion_rate
+"Gross reserves, no deductions",0,48805.0,-18589.8,1001.4
+minus china_swap,18291,30514.0,-298.8,1601.7
+minus dollar_reserve_requirements,34188,14617.0,15598.2,3343.8

@@ -1,0 +1,6 @@
+aggregate,pesos_bn,usd_needed_m,gap_vs_gross_m,gap_vs_net_m,coverage_gross_pct,coverage_net_pct,conversion_rate_gross,conversion_rate_net
+Monetary base,48644.4,30072.2,-18732.8,15455.2,162.3,48.6,996.7,3327.9
+Base + BCRA peso securities and repos,48875.7,30215.2,-18589.8,15598.2,161.5,48.4,1001.4,3343.8
+M2 (currency + sight deposits),100476.2,62114.9,13309.9,47497.9,78.6,23.5,2058.7,6873.9
+Currency + private peso deposits,160223.3,99050.9,50245.9,84433.9,49.3,14.8,3282.9,10961.4
+Currency + all peso deposits (M3),203054.9,125529.6,76724.6,110912.6,38.9,11.6,4160.5,13891.7

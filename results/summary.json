@@ -1,0 +1,34 @@
+{
+  "snapshot_date": "2026-12-02",
+  "data_requested_to": "2026-12-09",
+  "data_downloaded": "2026-12-10",
+  "fx_wholesale": 1617.59,
+  "gross_reserves_musd": 48805.0,
+  "net_deductions_musd": {
+    "china_swap": 18291,
+    "dollar_reserve_requirements": 15897
+  },
+  "illustrative_net_reserves_musd": 14617.0,
+  "fx_purchases": {
+    "window_start": "2025-12-03",
+    "window_end": "2026-12-02",
+    "total_m": 16533.3,
+    "months_covered": 12.0,
+    "per_month_m": 1377.8,
+    "pesos_issued_m": 23778706.7,
+    "intl_organisations_m": -5366.4
+  },
+  "narrow_goal_gap_vs_net_musd": 15598.2,
+  "assumptions": {
+    "net_deductions_musd": {
+      "china_swap": 18291,
+      "dollar_reserve_requirements": 15897
+    },
+    "imf_eff_2025_musd": 20000,
+    "time_deposit_bond_share": 1.0,
+    "purchase_window_days": 365,
+    "purchase_horizon_months": 12,
+    "path_b_months": 6,
+    "max_snapshot_lag_days": 10
+  }
+}

@@ -1,0 +1,5 @@
+option,usd_bought_m,gap_closed_m,requires,share_of_gap_pct
+FX purchases paid with new pesos (unsterilised),16533.3,0.0,"issuing ARS 26,744 bn, which adds USD 16,533 m to the base to be converted",0.0
+FX purchases funded by the Treasury (fiscal surplus or peso debt),16533.3,16533.3,"ARS 26,744 bn of Treasury pesos over 12 months (55% of today's base)",106.0
+New loan from the IMF or other lenders,0.0,20000.0,a package the size of the April 2025 IMF EFF; adds external debt,128.2
+Convert at a weaker exchange rate,0.0,15598.2,"conversion at 3,344 ARS/USD, 107% above today's rate",100.0

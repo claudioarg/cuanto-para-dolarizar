@@ -1,0 +1,71 @@
+{
+  "snapshot_date": "2026-12-02",
+  "data_requested_to": "2026-12-09",
+  "data_downloaded": "2026-12-10",
+  "fx_wholesale": 1617.59,
+  "gross_reserves_musd": 48805.0,
+  "net_deductions_musd": {
+    "china_swap": 18291,
+    "dollar_reserve_requirements": 15897
+  },
+  "illustrative_net_reserves_musd": 14617.0,
+  "fx_purchases": {
+    "window_start": "2025-12-03",
+    "window_end": "2026-12-02",
+    "total_m": 16533.3,
+    "months_covered": 12.0,
+    "per_month_m": 1377.8,
+    "pesos_issued_m": 23778706.7,
+    "intl_organisations_m": -5366.4
+  },
+  "narrow_goal_gap_vs_net_musd": 15598.2,
+  "assumptions": {
+    "net_deductions_musd": {
+      "china_swap": 18291,
+      "dollar_reserve_requirements": 15897
+    },
+    "imf_eff_2025_musd": 20000,
+    "time_deposit_bond_share": 1.0,
+    "purchase_window_days": 365,
+    "purchase_horizon_months": 12,
+    "path_b_months": 6,
+    "max_snapshot_lag_days": 10
+  }
+}
+
+== Coverage (ARS bn, USD m, %, ARS per USD)
+                            aggregate  pesos_bn  usd_needed_m  gap_vs_gross_m  gap_vs_net_m  coverage_gross_pct  coverage_net_pct  conversion_rate_gross  conversion_rate_net
+                        Monetary base   48644.4       30072.2        -18732.8       15455.2               162.3              48.6                  996.7               3327.9
+Base + BCRA peso securities and repos   48875.7       30215.2        -18589.8       15598.2               161.5              48.4                 1001.4               3343.8
+       M2 (currency + sight deposits)  100476.2       62114.9         13309.9       47497.9                78.6              23.5                 2058.7               6873.9
+     Currency + private peso deposits  160223.3       99050.9         50245.9       84433.9                49.3              14.8                 3282.9              10961.4
+    Currency + all peso deposits (M3)  203054.9      125529.6         76724.6      110912.6                38.9              11.6                 4160.5              13891.7
+
+== Net-reserve range (USD m)
+                       definition  deducted_m  net_reserves_m  narrow_gap_m  narrow_conversion_rate
+    Gross reserves, no deductions           0         48805.0      -18589.8                  1001.4
+                 minus china_swap       18291         30514.0        -298.8                  1601.7
+minus dollar_reserve_requirements       34188         14617.0       15598.2                  3343.8
+
+== Options for the narrow goal (gap USD 15,598 m)
+                                                           option  usd_bought_m  gap_closed_m                                                                   requires  share_of_gap_pct
+                  FX purchases paid with new pesos (unsterilised)       16533.3           0.0 issuing ARS 26,744 bn, which adds USD 16,533 m to the base to be converted               0.0
+FX purchases funded by the Treasury (fiscal surplus or peso debt)       16533.3       16533.3       ARS 26,744 bn of Treasury pesos over 12 months (55% of today's base)             106.0
+                           New loan from the IMF or other lenders           0.0       20000.0           a package the size of the April 2025 IMF EFF; adds external debt             128.2
+                                Convert at a weaker exchange rate           0.0       15598.2                       conversion at 3,344 ARS/USD, 107% above today's rate             100.0
+
+== Loan needed by months of Treasury-funded purchases
+ months_of_purchases  fx_purchases_m  treasury_pesos_bn  loan_needed_m
+                   0             0.0                0.0        15598.2
+                   3          4133.3             6686.0        11464.9
+                   6          8266.6            13372.0         7331.6
+                   9         12400.0            20058.0         3198.3
+                  12         15598.2            25231.5            0.0
+
+== Paths
+                            goal                                                      path  fx_purchases_m  loans_m  conversion_rate  months_of_purchases  bond_m  bond_at_path_rate_m  treasury_pesos_bn  rate_vs_today_pct
+         Base + BCRA liabilities                         A. Treasury-funded purchases only         15598.2      0.0           1617.6                 11.3     0.0                  0.0            25231.5                0.0
+         Base + BCRA liabilities           B. 6 months of Treasury-funded purchases + loan          8266.6   7331.6           1617.6                  6.0     0.0                  0.0            13372.0                0.0
+         Base + BCRA liabilities                            C. Weaker conversion rate only             0.0      0.0           3343.8                  0.0     0.0                  0.0                0.0              106.7
+Currency + private peso deposits        D. Bonex + Treasury-funded purchases, rest by rate         16533.3      0.0           2817.7                 12.0 44789.8              25713.0            26744.0               74.2
+Currency + private peso deposits E. Bonex + Treasury-funded purchases + loan, rest by rate         16533.3  20000.0           1716.0                 12.0 44789.8              42221.9            26744.0                6.1

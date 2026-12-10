@@ -1,0 +1,6 @@
+goal,path,fx_purchases_m,loans_m,conversion_rate,months_of_purchases,bond_m,bond_at_path_rate_m,treasury_pesos_bn,rate_vs_today_pct
+Base + BCRA liabilities,A. Treasury-funded purchases only,15598.2,0.0,1617.6,11.3,0.0,0.0,25231.5,0.0
+Base + BCRA liabilities,B. 6 months of Treasury-funded purchases + loan,8266.6,7331.6,1617.6,6.0,0.0,0.0,13372.0,0.0
+Base + BCRA liabilities,C. Weaker conversion rate only,0.0,0.0,3343.8,0.0,0.0,0.0,0.0,106.7
+Currency + private peso deposits,"D. Bonex + Treasury-funded purchases, rest by rate",16533.3,0.0,2817.7,12.0,44789.8,25713.0,26744.0,74.2
+Currency + private peso deposits,"E. Bonex + Treasury-funded purchases + loan, rest by rate",16533.3,20000.0,1716.0,12.0,44789.8,42221.9,26744.0,6.1
